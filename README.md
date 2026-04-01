@@ -11,6 +11,8 @@ Connectiva is an ML-based decision tool that helps plan **meaningful connectivit
 
 Team Connectiva built it for the **ITU Universal and Meaningful Connectivity (UMC) Data Hackathon 2026**, where it placed **6th out of 119 international teams**.
 
+Built in March–April 2026, with the Ramgati pilot added in May 2026.
+
 <p align="center">
   <img src="assets/screenshots/dark/dashboard-map.png" width="900" alt="Connectiva dashboard: district classification map">
 </p>

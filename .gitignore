@@ -1,0 +1,26 @@
+# deps / builds
+node_modules/
+dist/
+dist-ssr/
+venv/
+.venv/
+__pycache__/
+*.pyc
+build/
+# data & secrets
+files/data/
+field data-ramgati/
+*.db
+*.sqlite
+.env
+.env.*
+*.pem
+*.key
+website/backend/news_cache.json
+website/backend/*.csv
+website/frontend/data/
+# office temp / OS
+~$*
+.DS_Store
+Thumbs.db
+*.log

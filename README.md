@@ -137,3 +137,37 @@ The script creates the Python environment, installs the frontend dependencies, s
 
 ## License
 Built for the ITU UMC Data Hackathon 2026. © Team Connectiva. All rights reserved. The code is shared for portfolio and reference purposes.
+
+## Reports
+- [Furnished report v2 (PDF)](docs/reports/connectiva-furnished-report-v2.pdf)
+- [Holistic report v2 (PDF)](docs/reports/connectiva-holistic-report-v2.pdf)
+- [Step 2 report (PDF)](docs/reports/connectiva-step-2-report.pdf)
+- [Descriptive summary (PDF)](docs/reports/connectiva-descriptive-summary.pdf)
+- Technical reports: [0](docs/reports/connectiva-technical-report-0.pdf), [1](docs/reports/connectiva-technical-report-1.pdf), [2](docs/reports/connectiva-technical-report-2.pdf), [3](docs/reports/connectiva-technical-report-3.pdf)
+- [Follow-up questionnaire and answers (PDF)](docs/reports/follow-up-questionnaire-and-answers.pdf)
+
+## Slides
+- [Step 1 slides (PDF)](docs/slides/connectiva-step-1-slides.pdf)
+- [Step 2 slides (PDF)](docs/slides/connectiva-step-2-slides.pdf)
+
+## Notes
+- [Execution plan](docs/notes/connectiva-execution-plan.md)
+- [Presentation pack](docs/notes/connectiva-presentation-pack.md)
+- [Q&A preparation](docs/notes/connectiva-qna.md)
+- [Speech](docs/notes/connectiva-speech.md)
+- [Step 2 notes](docs/notes/team-connectiva-step-2.txt)
+
+## Ramgati pilot
+- [Problem description (PDF)](docs/ramgati/problem-description.pdf)
+- [Comparative table from the survey, aggregated by age group (PDF)](docs/ramgati/comparative-table-from-survey.pdf)
+- [Survey questions, blank form (PDF)](docs/ramgati/survey-questions-blank-form.pdf)
+
+## Mind map and development screenshots
+![Mind map](assets/notebooklm-mind-map.png)
+
+| | | |
+|---|---|---|
+| ![](assets/development/01-eda-dashboard.png) | ![](assets/development/02-model-training-output.png) | ![](assets/development/03-data-merge-log.png) |
+| ![](assets/development/04-notebook-files.png) | ![](assets/development/05-assistant-summary.png) | ![](assets/development/06-problem-summary.png) |
+| ![](assets/development/07-field-survey-insights.png) | ![](assets/development/08-model-metrics.png) | ![](assets/development/09-correlation-table.png) |
+| ![](assets/development/10-division-scores.png) | ![](assets/development/11-assistant-recommendations.png) | ![](assets/development/12-feature-notes.png) |

@@ -138,9 +138,7 @@ The script creates the Python environment, installs the frontend dependencies, s
 ## Certificate
 ITU Academy acknowledgement of participation in the workshop "Data Hackathon: Bridging the digital divide by uncovering digital deserts" (online), issued 13 July 2026.
 
-<p align="center">
-  <img src="docs/certificates/itu-academy-data-hackathon-participation.jpg" width="520" alt="ITU Academy acknowledgement of participation">
-</p>
+[View the ITU Academy certificate](https://github.com/Oliul-Taj/Oliul-Taj/blob/main/certificates/competitive/2026-itu-academy-data-hackathon.jpg)
 
 ## License
 Built for the ITU UMC Data Hackathon 2026. © Team Connectiva. All rights reserved. The code is shared for portfolio and reference purposes.
